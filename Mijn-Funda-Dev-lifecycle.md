@@ -104,3 +104,8 @@ Ik heb een lighthouse test gedaan, zie resultaat hieronder: <br> <br>
 
 -- Ik heb probeerde zoveel mogelijk feedback gekrijgen die ik voor de volgende projecten kan vermijden. Heb ik ook gekregen van een Funda Frontender. **Feedback** kan je hier vinden: https://github.com/iBadr49/MijnFunda-object-detail-page/issues. 
 
+### ToetsenBoard
+Doormiddel van de **tab** toets kon ik overal op de website komen. Je kon knoppen bedienen en gebruiken door de Enter knop op het toetsenbord. Alle interacties konden dus worden gebruikt door het toetsenbord. Misschien kan ik ook een focus state toevoegen op precies te weten waar je bent zonder Enter te klikken.
+
+
+
