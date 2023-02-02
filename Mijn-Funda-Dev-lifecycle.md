@@ -9,9 +9,14 @@ Na de briefing van de opdrachtgever **Lars** begon ik met een debriefing te schr
 
 ## Ontwerpen
 -- Ik begon gelijk met een mobile versie schets van de pagina die ik wilde bouwen, zie hieronder: <br>
+### 📸 - First attempt 
 
 <img src="https://user-images.githubusercontent.com/112857932/216185473-95c8bf79-bae6-4a96-93f8-eaf26d2bf27e.jpeg" width="24%">
 <img src="https://user-images.githubusercontent.com/112857932/216185549-268239c0-e767-4752-be70-546c899065fa.jpg" width="26%">
+
+### 📸 - last attempt (WireFlow)
+
+<img src="https://user-images.githubusercontent.com/112857932/216401327-a466c98a-548c-4287-ad0c-b98c5b73a3fc.jpg" width="27%">
 
 <br>
 
